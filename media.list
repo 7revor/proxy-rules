@@ -17,20 +17,7 @@ DOMAIN-SUFFIX,embyplus.org
 
 # HXD
 DOMAIN-SUFFIX,bili.rip
-DOMAIN-SUFFIX,emby.as174.de
+DOMAIN-SUFFIX,as174.de
 
-
-# jable
-DOMAIN-SUFFIX,jable.tv
-# eporner
-DOMAIN-SUFFIX,eporner.com
-# missav
-DOMAIN-KEYWORD,missav
-DOMAIN-SUFFIX,surrit.com
-DOMAIN-SUFFIX,surrit.store
-# fuq
-DOMAIN-SUFFIX,fuq.com
-# porn hub
-DOMAIN-SUFFIX,pornhub.com
-DOMAIN-SUFFIX,xhamster.com
-DOMAIN-SUFFIX,xhcdn.com
+# HDSKU
+DOMAIN-SUFFIX,lovehd.de
