@@ -22,6 +22,7 @@ DOMAIN-KEYWORD,openai
 PROCESS-NAME,Codex*
 PROCESS-NAME,codex*
 PROCESS-NAME,ChatGPT*
+PROCESS-NAME,Skydive*
 
 # cursor
 DOMAIN-SUFFIX,cursor.com
